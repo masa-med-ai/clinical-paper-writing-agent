@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Clinical Paper Writing Agent: manuscript design and section-by-section drafting for Japanese-speaking clinical researchers.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "clinical-paper-writing-agent",
       "source": "./",
       "description": "Design and draft a clinical research paper through a guided conversation: refine the research question, outline the IMRAD structure and figures, then write each section in English with reviewer-proofing checks, PubMed citations and a whole-manuscript consistency check. Dialogue in Japanese.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Masashi Misawa"
       },

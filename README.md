@@ -26,7 +26,8 @@ A plugin for Claude Code and Codex that helps clinical researchers turn a study 
 
 1. **Preliminaries.** Reads the design document, confirms the target journal, and starts a manuscript note that holds the confirmed numbers and terms.
 2. **Section choice.** The recommended order is Methods, Results, Introduction, Discussion. Abstract, Title and Keywords, Cover letter, Declarations and Figure legends are also covered.
-3. **Questions and draft.** Follows a procedure for each section and drafts in English. Missing facts are marked `[TBD]`, never invented.
+3. **Questions and draft.** Follows a procedure for each section, asks as many questions as it needs, and drafts in English. Missing facts are marked `[TBD]`, never invented.
+   - **The manuscript lives in one shared document.** Where artifacts are available it is a document artifact; elsewhere it is `manuscript.md`. Text you edit yourself is not overwritten.
 4. **Reviewer-proofing.** Checks prespecified versus post hoc analyses, absolute and relative effect sizes, the direction of bias in each limitation, and spin.
 5. **Whole-manuscript check.** Once all sections exist, checks that numbers agree across sections, that Methods and Results correspond, that the conclusion answers the stated aim, and which reporting guideline items are still missing.
 
