@@ -1,0 +1,38 @@
+{
+  "name": "clinical-paper-writing-agent",
+  "version": "1.0.0",
+  "description": "Design and draft a clinical research paper through a guided conversation: refine the research question, outline the IMRAD structure and figures, then write each section in English with reviewer-proofing checks, PubMed citations and a whole-manuscript consistency check. Dialogue in Japanese.",
+  "author": {
+    "name": "Masashi Misawa"
+  },
+  "homepage": "https://github.com/masa-med-ai/clinical-paper-writing-agent",
+  "repository": "https://github.com/masa-med-ai/clinical-paper-writing-agent",
+  "license": "MIT",
+  "keywords": [
+    "clinical-research",
+    "medical-writing",
+    "manuscript",
+    "imrad",
+    "equator",
+    "pubmed",
+    "japanese"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Clinical Paper Writing Agent",
+    "shortDescription": "臨床研究論文の設計と執筆を対話しながら進めます",
+    "longDescription": "臨床研究の論文を、設計と執筆の2段階で支援します。manuscript-design は抄録・スライド・研究メモから Research Question、IMRAD の段落構成、追加解析と図表案を設計書にまとめます。clinical-paper は設計書やデータをもとに各セクションを英語で起草し、査読で問われやすい点の点検、PubMed 文献の引用、原稿全体の整合チェックまで行います。学術原稿の作成支援であり、医療行為の助言ではありません。データは匿名化してから入力してください。",
+    "developerName": "Masashi Misawa",
+    "category": "Education & Research",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/masa-med-ai/clinical-paper-writing-agent",
+    "defaultPrompt": [
+      "この学会抄録を論文にしたいです。設計から始めてください",
+      "設計書をもとに Methods を書いてください",
+      "投稿前に原稿全体の整合をチェックしてください"
+    ]
+  }
+}

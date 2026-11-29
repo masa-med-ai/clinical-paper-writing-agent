@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clinical Paper"
+  short_description: "臨床研究論文をセクションごとに英語で起草します"
+  default_prompt: "設計書をもとに Methods を書いてください"

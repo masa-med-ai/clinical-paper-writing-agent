@@ -1,0 +1,20 @@
+{
+  "name": "clinical-paper-writing-agent",
+  "interface": {
+    "displayName": "Clinical Paper Writing Agent"
+  },
+  "plugins": [
+    {
+      "name": "clinical-paper-writing-agent",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}

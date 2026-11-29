@@ -1,0 +1,20 @@
+{
+  "name": "clinical-paper-writing-agent",
+  "version": "1.0.0",
+  "description": "Design and draft a clinical research paper through a guided conversation: refine the research question, outline the IMRAD structure and figures, then write each section in English with reviewer-proofing checks, PubMed citations and a whole-manuscript consistency check. Dialogue in Japanese.",
+  "author": {
+    "name": "Masashi Misawa"
+  },
+  "homepage": "https://github.com/masa-med-ai/clinical-paper-writing-agent",
+  "repository": "https://github.com/masa-med-ai/clinical-paper-writing-agent",
+  "license": "MIT",
+  "keywords": [
+    "clinical-research",
+    "medical-writing",
+    "manuscript",
+    "imrad",
+    "equator",
+    "pubmed",
+    "japanese"
+  ]
+}

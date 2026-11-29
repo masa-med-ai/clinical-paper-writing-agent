@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manuscript Design"
+  short_description: "論文の構成・追加解析・図表を設計書にまとめます"
+  default_prompt: "この学会抄録を論文にしたいです。設計から始めてください"
